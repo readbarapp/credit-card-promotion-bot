@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-22T06:47:44.000Z",
-  "lastUpdatedHkt": "22/12/2026 14:47:44",
+  "lastUpdated": "2026-12-23T06:01:53.000Z",
+  "lastUpdatedHkt": "23/12/2026 14:01:53",
   "generatedBy": "scripts/scraper.js + heuristic",
   "banks": [
     {
@@ -64,10 +64,10 @@
   "errors": [],
   "stats": {
     "total": 78,
-    "active": 45,
+    "active": 44,
     "isNew": 0,
     "expiring7d": 0,
-    "durationMs": 2985580
+    "durationMs": 2617423
   },
   "offers": [
     {
@@ -90,25 +90,7 @@
       "deadline": "2026-12-31",
       "url": "https://www.hangseng.com/zh-hk/personal/insurance-mpf/retirement-wealth-education/eincomepro-guaranteed/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
-      "isNew": false,
-      "status": "active"
-    },
-    {
-      "id": "b9535c2bdf6ed405",
-      "bank_id": "hangseng",
-      "bank_name": "恒生銀行",
-      "title": "紙黃金交易服務更新",
-      "rewards": "於手機隨時查閱長達24個月的交易紀錄，最低交易單位0.01錢 頁底備註 2",
-      "conditions": [
-        "最低簽賬",
-        "指定商戶"
-      ],
-      "requires_registration": "Yes",
-      "deadline": "2026-12-31",
-      "url": "https://www.hangseng.com/zh-hk/online/account/gold-transfers/buy-sell/",
-      "firstSeenDate": "2026-12-08",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -132,7 +114,24 @@
       "deadline": "2026-12-31",
       "url": "https://www.hangseng.com/zh-hk/personal/cards/products/travel-plus-card/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
+      "isNew": false,
+      "status": "active"
+    },
+    {
+      "id": "b9535c2bdf6ed405",
+      "bank_id": "hangseng",
+      "bank_name": "恒生銀行",
+      "title": "紙黃金交易服務更新",
+      "rewards": "查閱長達24個月的交易紀錄",
+      "conditions": [
+        "最低交易單位0.01錢"
+      ],
+      "requires_registration": "No",
+      "deadline": "2026-12-31",
+      "url": "https://www.hangseng.com/zh-hk/online/account/gold-transfers/buy-sell/",
+      "firstSeenDate": "2026-12-08",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -141,16 +140,16 @@
       "bank_id": "hangseng",
       "bank_name": "恒生銀行",
       "title": "結餘轉戶私人貸款",
-      "rewards": "最高港幣26,000現金回贈",
+      "rewards": "可享高達港幣26,000元現金回贈；貸款額高達月薪21倍；0%手續費；還清債務之餘可獲批核額外現金高達月薪8倍；7天冷靜期內提早清還可免息、免手續費",
       "conditions": [
-        "提交最近一個月薪金證明",
-        "使用貸款還清信用卡債務"
+        "申請結餘轉戶私人貸款",
+        "提交最近一個月薪金證明"
       ],
-      "requires_registration": "Yes",
+      "requires_registration": "No",
       "deadline": "2026-12-31",
       "url": "https://www.hangseng.com/zh-hk/personal/loans/debt-consolidation-loan/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -174,7 +173,7 @@
       "deadline": "2026-12-31",
       "url": "https://www.hangseng.com/zh-hk/personal/insurance-mpf/retirement-wealth-education/steady-pay/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -183,22 +182,15 @@
       "bank_id": "hangseng",
       "bank_name": "恒生銀行",
       "title": "投保個人意外保障計劃",
-      "rewards": "可享首年保費85折優惠及港幣200電子購物禮券 頁底備註 4 由安達保險香港有限公司承保。",
+      "rewards": "首年保費85折優惠及港幣200電子購物禮券",
       "conditions": [
-        "意外身亡／永久傷殘一筆過賠償，應付突發需要",
-        "主受保人的投保年齡可高達69歲，續保年齡至79歲，確保你在人生每個階段都受保障",
-        "主受保人如因意外住院，計劃會協助你支付寵物酒店費用，無需擔心寵物的照顧問題",
-        "保障因意外而引致的醫療費用，以及你因意外導致第三者受傷而須承擔的法律責任",
-        "他在3個月前已投保「個人意外保障計劃」尊尚計劃",
-        "他須住院一星期以接受治療和觀察，期間需要將愛犬送到寵物酒店暫住",
-        "賠償透過自動轉賬直接存入他指定的銀行戶口",
-        "學生可否投保此計劃?"
+        "投保個人意外保障計劃"
       ],
       "requires_registration": "No",
       "deadline": "2026-12-31",
       "url": "https://www.hangseng.com/zh-hk/personal/insurance-mpf/accident-household/personal-accident/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -213,7 +205,7 @@
       "deadline": "2026-12-31",
       "url": "https://www.hangseng.com/cms/emkt/pmo/grp06/p55/chi/index.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -235,7 +227,7 @@
       "deadline": "2026-12-31",
       "url": "https://www.hangseng.com/zh-hk/personal/cards/online-applications/credit-cards/mmpower-card-details/?id=MMPOWER",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -259,22 +251,7 @@
       "deadline": "2026-12-31",
       "url": "https://www.hangseng.com/zh-hk/personal/insurance-mpf/travel-ins/studysure/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
-      "isNew": false,
-      "status": "active"
-    },
-    {
-      "id": "34b6fdeac94da326",
-      "bank_id": "hangseng",
-      "bank_name": "恒生銀行",
-      "title": "美國市場走勢反覆，精準駕馭投資機遇",
-      "rewards": "了解更多投資產品讓你涉足美國市場。 頁底備註 8",
-      "conditions": [],
-      "requires_registration": "No",
-      "deadline": "2026-12-31",
-      "url": "https://www.hangseng.com/cms/emkt/pmo/grp03/p37/chi/index.html",
-      "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -298,7 +275,7 @@
       "deadline": "2026-12-31",
       "url": "https://www.hkbea.com/html/tc/bea-unionpay-dual-currency-diamond-card.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -322,31 +299,7 @@
       "deadline": "2026-12-31",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-world-mastercard.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
-      "isNew": false,
-      "status": "active"
-    },
-    {
-      "id": "fc9aa4646959a790",
-      "bank_id": "hangseng",
-      "bank_name": "恒生銀行",
-      "title": "守護安樂窩，家人毛孩同樣受保",
-      "rewards": "家居保保費8折及高達港幣300購物禮券！ 頁底備註 3 由安達保險香港有限公司承保",
-      "conditions": [
-        "保障你、同住家人或寵物（貓和狗）因疏忽導致他人受傷或財物損失而需負上的法律責任",
-        "適用於受保期間同時成功投保或持有有效由本公司發出的「旅遊綜合保障計劃」",
-        "她於2個月前已為住所投保了「家安心家居保障計劃」尊尚計劃和自選建築物保障",
-        "然後，她提交了索償申請並提供以下文件：",
-        "賠償透過自動轉賬直接存入她指定的銀行戶口",
-        "作為業主，我可否為出租的物業投保此計劃？",
-        "恒生銀行有限公司(「恒生銀行」)已於保險業監管局註冊為保險代理機構(牌照號碼: FA3168)及獲安達保險授權分銷本計劃",
-        "投保本計劃須向安達保險支付保費，安達保險會向恒生銀行就銷售本計劃提供佣金及業績獎金，而恒生銀行目前所採取之銷售員工花紅制度，已包含員工多方面之表現，並非只著重銷售金額"
-      ],
-      "requires_registration": "No",
-      "deadline": "2027-01-08",
-      "url": "https://www.hangseng.com/zh-hk/personal/insurance-mpf/accident-household/home-care-plus/",
-      "firstSeenDate": "2026-11-17",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -355,22 +308,32 @@
       "bank_id": "hangseng",
       "bank_name": "恒生銀行",
       "title": "投保旅遊綜合保障計劃",
-      "rewards": "可享加碼優惠高達港幣600電子購物禮券 頁底備註 4 由安達保險香港有限公司承保",
+      "rewards": "高達港幣600電子購物禮券",
       "conditions": [
-        "如果經常外遊，可以考慮為自己和家人投保全年旅遊保障，保障全年無限次旅程，隨時應對各種意外情況！",
-        "當地醫生建議她需要即時返港治療",
-        "賠償透過自動轉賬直接存入她指定的銀行戶口",
-        "我可否在抵達目的地時才投保旅遊綜合保障計劃？",
-        "如我已購買人壽保險，我是否需要購買任何旅遊保險？",
-        "申請旅遊保險索償",
-        "恒生銀行有限公司(「恒生銀行」)已於保險業監管局註冊為保險代理機構(牌照號碼: FA3168)及獲安達保險授權分銷本計劃",
-        "投保本計劃須向安達保險支付保費，安達保險會向恒生銀行就銷售本計劃提供佣金及業績獎金，而恒生銀行目前所採取之銷售員工花紅制度，已包含員工多方面之表現，並非只著重銷售金額"
+        "購買全年旅遊保障計劃"
       ],
       "requires_registration": "No",
       "deadline": "2027-01-08",
       "url": "https://www.hangseng.com/zh-hk/personal/insurance-mpf/travel-ins/travelsure/",
       "firstSeenDate": "2026-11-19",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
+      "isNew": false,
+      "status": "active"
+    },
+    {
+      "id": "fc9aa4646959a790",
+      "bank_id": "hangseng",
+      "bank_name": "恒生銀行",
+      "title": "守護安樂窩，家人毛孩同樣受保",
+      "rewards": "保費8折 (80% discount) 及最高港幣300購物禮券",
+      "conditions": [
+        "需向安達保險支付保費以投保本計劃"
+      ],
+      "requires_registration": "No",
+      "deadline": "2027-01-08",
+      "url": "https://www.hangseng.com/zh-hk/personal/insurance-mpf/accident-household/home-care-plus/",
+      "firstSeenDate": "2026-11-17",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -394,7 +357,7 @@
       "deadline": "2027-01-13",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-welcome-offer-sgw.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -418,7 +381,7 @@
       "deadline": "2027-01-13",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-welcome-offer-wmc-q1.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -427,19 +390,46 @@
       "bank_id": "hangseng",
       "bank_name": "恒生銀行",
       "title": "立即登記冬日簽賬賞",
-      "rewards": "每階段累積合資格簽賬可享額外高達$400／80,000積分；符合條件並以恒生Visa卡於該階段本地餐飲或網上簽賬滿$6,000，再享額外$200／40,000積分；整個推廣期累積合資格簽賬滿$60,000，再享額外高達$800／160,000積分。三階段合共最高可享額外$2,600／520,000 yuu積分（enJoy卡客戶為yuu積分）。",
+      "rewards": "簽賬再賺額外高達$2,600 +FUN Dollars/ 520,000 yuu積分",
       "conditions": [
-        "以合資格恒生信用卡主卡於推廣期內登記優惠（恒生Mobile App或網上登記）",
-        "僅恒生Visa卡主卡（包括聯營卡或enJoy消費卡）可享指定卡額外獎賞，不適用附屬卡、其他消費卡、公司卡、商務卡、美元Visa金卡及專享卡",
-        "單一簽賬淨值需滿港幣500或以上方算合資格簽賬；每階段累積合資格簽賬達指定金額（如港幣6,000或以上）",
-        "以恒生Visa卡於該階段累積本地餐飲或網上簽賬滿港幣6,000或以上（適用額外獎賞）",
-        "整個推廣期內累積合資格簽賬滿港幣60,000或以上（適用額外獎賞）"
+        "恒生信用卡 喺內地、澳門以至全港18區都使得！指定線上及線下商戶涵蓋食、買、玩各種消費又使得，賺到嘅 下次去指定商戶簽賬即扣幫你慳錢！",
+        "KKday簽賬優惠",
+        "WeChat Pay HK綁卡跨境消費賞",
+        "綁卡及跨境消費賺高達港幣970電子現金券",
+        "由2026年12月1日至2027年2月28日，由成功登記日2起計憑恒生信用卡簽賬可享驚喜獎賞！",
+        "每階段累積指定合資格簽賬金額3，可享額外高達$400 / 80,000 積分",
+        "(全額以恒生Visa卡累積簽賬)",
+        "符合獎賞一簽賬要求，並於該階段以恒生Visa卡4累積本地餐飲或網上簽賬滿港幣6,000或以上，可享額外$200 / 40,000 積分"
       ],
       "requires_registration": "Yes",
       "deadline": "2027-02-28",
       "url": "https://www.hangseng.com/cms/emkt/pmo/grp05/p52/chi/index.html",
       "firstSeenDate": "2026-12-01",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
+      "isNew": false,
+      "status": "active"
+    },
+    {
+      "id": "4a50d72479d679bd",
+      "bank_id": "hangseng",
+      "bank_name": "恒生銀行",
+      "title": "「進息保」全保證人壽保險計劃",
+      "rewards": "用優惠碼「OFFERS」鎖定10年期高達4.55%保證回報率 頁底備註 3 由恒生保險有限公司承保",
+      "conditions": [
+        "指定癌症保障條款",
+        "「進息保」全保證人壽保險計劃是限額發售的，恒生保險保留權利停止接受本計劃的網上申請而毋須預先通知，或根據受保人及/或保單持有人提供的資料接受或拒絕本計劃的網上申請",
+        "當你申請「進息保」全保證人壽保險計劃時，保證受保受限於核保上限（根據每名受保人之已繳總保費計算），此上限由恒生保險不時更新",
+        "恒生保險可根據本計劃的銷售限額，保留接受或拒絕申請的權利",
+        "你應根據自身需要及負擔能力選擇合適的保險產品及不應只根據以上內容而作出任何決定",
+        "成功投保「進息保」後，由保單第2個月結日開始，直到保單期滿（即第10個保單周年日），你可收取每月保證入息",
+        "每月保證入息將在相關月結日起計的5個工作日後直接轉賬到你在申請時指定的恒生銀行戶口",
+        "客戶應跟據個人保險需要及其負擔能力而尋找人壽保險"
+      ],
+      "requires_registration": "No",
+      "deadline": "先到先得",
+      "url": "https://www.hangseng.com/zh-hk/personal/insurance-mpf/retirement-wealth-education/coupon-power/",
+      "firstSeenDate": "2026-11-25",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -448,22 +438,15 @@
       "bank_id": "hangseng",
       "bank_name": "恒生銀行",
       "title": "每月派息基金新登場",
-      "rewards": "預期年化收益率達4%–8%，簡單3步以港幣5,000 起網上認購 頁底備註 1",
+      "rewards": "預期年化收益率達4%–8%，簡單3步以港幣5,000 起網上認購",
       "conditions": [
-        "投資者須注意所有投資均涉及風險(包括可能會損失投資本金)，投資基金單位價格或價值可升亦可跌，過往表現並不可作為日後表現的指引",
-        "投資者在作出任何投資決定前，應小心閱讀及明白有關基金之銷售文件(包括基金詳情及當中所載之風險因素之全文) 及基金投資客戶須知",
-        "投資者應仔細考慮自己的投資目標、投資經驗、投資年期、財政狀況、風險承受能力、稅務後果及特定需要，亦應了解投資產品的性質，條款及風險",
-        "以下基金可能會廣泛地投資於金融衍生工具，故須承受較高的波動性以及較高的信貸╱交易對手及流通性風險",
-        "以下標以「#」之基金是根據本行內部評估界定為高收益債券基金，投資者認購此類基金時應審慎了解主要投資於高息債務證券之基金的特點及風險，有關詳情可參閱《基金投資客戶須知》",
-        "我們將根據您的要求顯示於「跨境理財通 - 南向通」計劃下合資格的投資基金產品列表",
-        "投資者須注意，所有投資涉及風險（包括可能會損失投資本金的風險），投資基金價格可升亦可跌，過往表現未必可作為日後表現的指引",
-        "投資者也應仔細考慮自己的投資目標、投資經驗、投資年期、財政狀況、風險承受能力、稅務後果及特定需要、及該投資是否適合其本身，亦應了解投資產品的性質，條款及風險"
+        "最低認購金額港幣5,000"
       ],
       "requires_registration": "No",
       "deadline": "未註明",
       "url": "https://www.hangseng.com/zh-hk/fundsupermart/fundlist/newfund/",
       "firstSeenDate": "2026-12-14",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -487,7 +470,7 @@
       "deadline": "未註明",
       "url": "https://www.hangseng.com/zh-hk/personal/loans/instalment-loan/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -496,16 +479,13 @@
       "bank_id": "hangseng",
       "bank_name": "恒生銀行",
       "title": "本港零售銀行No.1至抵美股優惠",
-      "rewards": "2股輝達 (NASDAQ: NVDA)，約值港幣 3,600元",
-      "conditions": [
-        "美股交易半價佣金優惠",
-        "參加美股必中大抽獎"
-      ],
+      "rewards": "美股交易半價佣金優惠兼參加美股必中大抽獎！",
+      "conditions": [],
       "requires_registration": "No",
       "deadline": "未註明",
       "url": "https://www.hangseng.com/cms/emkt/pmo/grp04/p95/chi/index.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -514,21 +494,16 @@
       "bank_id": "hangseng",
       "bank_name": "恒生銀行",
       "title": "貸款加借服務",
-      "rewards": "最高港幣3,800現金回贈",
+      "rewards": "網上申請專享高達港幣3,800現金回贈",
       "conditions": [
-        "於服務時間內（星期一至五 9am-8:55pm；星期六 9am-5:55pm）提交申請",
-        "符合信貸評分審批要求",
-        "提供所需資料（如有效恒生個人戶口號碼）",
-        "為現有私人分期貸款客戶",
-        "已償還之貸款期數達一個月或以上",
-        "已償還本金逾港幣3,000元",
-        "具備準時還款紀錄"
+        "現有私人分期貸款客戶",
+        "網上申請"
       ],
       "requires_registration": "No",
       "deadline": "未註明",
       "url": "https://www.hangseng.com/zh-hk/personal/loans/top-up-loan/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -537,15 +512,18 @@
       "bank_id": "hangseng",
       "bank_name": "恒生銀行",
       "title": "手機提款服務",
-      "rewards": "每日最高提款港幣10,000元，透過恒生流動理財應用程式使用NFC或QR碼於自動櫃員機提款，無需實體銀行卡",
+      "rewards": "免費使用手機提款服務，透過恒生流動理財應用程式設立指示，於恒生或滙豐自動櫃員機以NFC或QR code提取現金，每日最高限額港幣10,000元",
       "conditions": [
-        "於恒生流動理財服務應用程式中選取手機提款服務"
+        "須使用恒生個人流動理財服務應用程式",
+        "須於應用程式內設立「手機提款」指示",
+        "須持有合資格恒生戶口",
+        "須前往支援NFC或QR code的恒生或滙豐自動櫃員機/多功能自動櫃員機"
       ],
-      "requires_registration": "No",
+      "requires_registration": "Yes",
       "deadline": "未註明",
       "url": "https://www.hangseng.com/zh-hk/personal/digital/personal-mobile-app/mobile-cash-withdrawal/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -554,17 +532,16 @@
       "bank_id": "hangseng",
       "bank_name": "恒生銀行",
       "title": "綠色按揭 - 為你起動未來新可能",
-      "rewards": "成功提取按揭貸款可享現金回贈，最終金額視乎財務狀況、還款能力和貸款額而定，於提取貸款後存入指定按揭貸款供款戶口；如現金回贈總額超過綠色按揭貸款額的1%，須用於扣除按揭貸款額。",
+      "rewards": "成功提取按揭貸款可享現金回贈，最終金額視乎財務狀況、還款能力及貸款額，並存入指定按揭貸款供款戶口；適用於最終提取按揭貸款額港幣1,000,000或以上的客戶，如現金回贈總額超過綠色按揭貸款額的1%，須用於扣除按揭貸款額。",
       "conditions": [
-        "獲恒生銀行批核按揭申請",
-        "最終提取按揭貸款額為港幣1,000,000或以上",
-        "成功提取按揭貸款"
+        "成功提取按揭貸款",
+        "最終提取按揭貸款額達港幣1,000,000或以上"
       ],
       "requires_registration": "No",
       "deadline": "未註明",
       "url": "https://www.hangseng.com/zh-hk/personal/mortgages/green-mortgage/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -573,22 +550,13 @@
       "bank_id": "hangseng",
       "bank_name": "恒生銀行",
       "title": "政府資助房屋按揭貸款",
-      "rewards": "高達95%貸款成數，另有H按或P按計劃供選擇 頁底備註 1",
-      "conditions": [
-        "(1) 不包括已支付香港房屋委員會之訂金/意向金",
-        "Q.1 可否申請公屋或居屋加按或轉按?",
-        "可以，但客戶必須先取得由房屋委員會所發出的加按/轉按同意書",
-        "計劃容許獲發配額的合資格白表申請者在房委會的居者有其屋計劃第二市場或房協的「住宅發售計劃」第二市場購買一個未補價的單位",
-        "Q.4 申請公屋或居屋按揭一般需要遞交什麼文件呢?",
-        "申請公屋或居屋按揭只須憑買賣合約、身份證及入息文件親臨恒生按揭中心、銀行分行或網上辦理按揭申請",
-        "Q.5 購買居屋時需繳付什麼費用? 居屋申請人需繳以下費用：",
-        "土地註冊署登記契據文件的註冊費"
-      ],
+      "rewards": "居者有其屋計劃：綠表按揭成數高達樓價95%，白表按揭成數高達樓價90%，還款期長達30年，免提早清贖費；租者置其屋計劃：公屋按揭貸款額高達樓價100%（不包括已支付香港房屋委員會之訂金/意向金），還款期長達30年，免部份還款手續費及提早清贖費；綠表置居計劃：按揭成數高達樓價95%，還款期長達30年，免提早清贖費",
+      "conditions": [],
       "requires_registration": "No",
       "deadline": "未註明",
       "url": "https://www.hangseng.com/zh-hk/personal/mortgages/government-housing/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -607,7 +575,7 @@
       "deadline": "未註明",
       "url": "https://www.hangseng.com/zh-hk/personal/mortgages/property-refinancing/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -631,7 +599,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-welcome-offer-bea-dual-card.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -649,7 +617,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-dining-offer-yro.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -667,7 +635,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-travel-offer-mastercard.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -686,7 +654,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-entertainment-offer-2027-tsai-chin.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -704,7 +672,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-shopping-offer-hkjd-mall.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -721,7 +689,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com//html/tc/bea-credit-card-rewards-redemption-plus-campaign.html",
       "firstSeenDate": "2026-12-09",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -740,7 +708,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-cash-in-hand-programme.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -757,7 +725,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-rewards-shangri-la-promotion-2026.html",
       "firstSeenDate": "2026-12-09",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -781,7 +749,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-cash-in-hand-statement-instalment.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -799,7 +767,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-rewards-and-spending-offer-onlinebillpaymentandbalancetransfer.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -823,7 +791,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-cash-in-hand-balance-transfer.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -841,7 +809,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-cashadvance.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -865,7 +833,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-welcome-offer-bea-goal-card.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -889,7 +857,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-welcome-offer-goal-student-card.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -911,7 +879,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-virtual-card.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -935,7 +903,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/suppcard.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -959,7 +927,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-aia-credit-card.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -980,24 +948,7 @@
       "deadline": "未註明",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-welcome-offer-jcb-card.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
-      "isNew": false,
-      "status": "active"
-    },
-    {
-      "id": "4a50d72479d679bd",
-      "bank_id": "hangseng",
-      "bank_name": "恒生銀行",
-      "title": "「進息保」全保證人壽保險計劃",
-      "rewards": "使用優惠碼「OFFERS」可鎖定10年期高達4.55%保證回報率",
-      "conditions": [
-        "用優惠碼「OFFERS」鎖定10年期高達4.55%保證回報率 頁底備註 1 由恒生保險有限公司承保"
-      ],
-      "requires_registration": "Yes",
-      "deadline": "額滿即止",
-      "url": "https://www.hangseng.com/zh-hk/personal/insurance-mpf/retirement-wealth-education/coupon-power/",
-      "firstSeenDate": "2026-11-25",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -1020,7 +971,7 @@
       "deadline": "額滿即止",
       "url": "https://www.hangseng.com/zh-hk/personal/insurance-mpf/retirement-wealth-education/quickreward-endowment/",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "active"
     },
@@ -1044,7 +995,7 @@
       "deadline": "2025-12-31",
       "url": "https://www.hkbea.com/html/tc/bea-credit-card-welcome-offer-diamond-student-card.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "expired"
     },
@@ -1199,7 +1150,7 @@
       "deadline": "2026-10-01",
       "url": "https://www.hangseng.com/cms/emkt/pmo/grp02/p51/chi/index.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "expired"
     },
@@ -1238,9 +1189,25 @@
       "deadline": "2026-12-01",
       "url": "https://www.hangseng.com/cms/emkt/pmo/grp06/p04/chi/index.html",
       "firstSeenDate": "2026-11-04",
-      "lastSeenDate": "2026-12-22",
+      "lastSeenDate": "2026-12-23",
       "isNew": false,
       "status": "expired"
+    },
+    {
+      "id": "34b6fdeac94da326",
+      "bank_id": "hangseng",
+      "bank_name": "恒生銀行",
+      "title": "美國市場走勢反覆，精準駕馭投資機遇",
+      "rewards": "了解更多投資產品讓你涉足美國市場。 頁底備註 8",
+      "conditions": [],
+      "requires_registration": "No",
+      "deadline": "2026-12-31",
+      "url": "https://www.hangseng.com/cms/emkt/pmo/grp03/p37/chi/index.html",
+      "firstSeenDate": "2026-11-04",
+      "lastSeenDate": "2026-12-22",
+      "isNew": false,
+      "status": "expired",
+      "expiredDate": "2026-12-23"
     },
     {
       "id": "91ceeee3dda8ba5d",
